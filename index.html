@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Культура и наука Нового Времени в Западной Европе</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        /* ===== Палитра и базовые токены из первого шаблона (deep navy + gold) ===== */
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/BG.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.4.Гуманизм: Культура и наука Нового Времени в Западной Европе</h1>
+    </header>
+
+    <div class="container">
+<section>
+  <h2>Культурный подъём в эпоху Возрождения</h2>
+  <p>С началом Нового времени Европа переживает невиданный культурный расцвет. Наука и искусство выходят из-под контроля церкви, развиваются связи между странами, а художники и учёные обращаются к образцам Античности.</p>
+  <p>Латинский язык постепенно заменяется на национальные (итальянский, французский, испанский). Люди учатся радоваться жизни, воспринимать природу и человека как ценность, а не грех.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K1.png" alt="Эпоха Возрождения" title="Расцвет искусства в Европе">
+    <div class="caption">Эпоха Возрождения изменила облик европейской культуры</div>
+  </div>
+</section>
+
+<section>
+  <h2>Гуманизм: новая философия</h2>
+  <p>Гуманизм (от лат. «humanus» — человеческий) — это новая система взглядов, в центре которой стоит человек, его разум, достоинство и свобода. Гуманисты выступали против церковного мракобесия и считали, что человек создан для счастья и творчества.</p>
+  <p>Гуманизм зародился в Италии (XIV–XV вв.), а позже распространился по всей Европе. Один из известнейших гуманистов — Томас Мор, автор книги «Утопия», описывающей идеальное общество.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K2.png" alt="Томас Мор" title="Томас Мор — гуманист и философ">
+    <div class="caption">Томас Мор описал общество, основанное на справедливости и разуме</div>
+  </div>
+</section>
+
+<section>
+  <h2>Литература и театр</h2>
+  <p>Одним из величайших писателей и драматургов был Уильям Шекспир (1564–1616), создавший бессмертные пьесы: «Ромео и Джульетта», «Гамлет», «Король Лир». Он называл человека «великолепным чудом природы» и видел в театре модель мира.</p>
+  <p>Ещё один гений эпохи — Мигель де Сервантес (1547–1616), автор «Дон Кихота» — героя, борющегося за справедливость в жестоком мире.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K3.png" alt="Шекспир" title="Уильям Шекспир">
+    <div class="caption">Шекспир — создатель величайших драм мировой культуры</div>
+  </div>
+</section>
+
+<section>
+  <h2>Живопись и скульптура</h2>
+  <p>🔹 <strong>Леонардо да Винчи</strong> — художник, учёный, изобретатель. Его «Мона Лиза» и «Мадонна с младенцем» прославляют красоту человека.  
+     🔹 <strong>Рафаэль</strong> — автор «Сикстинской мадонны», где выражено материнское предчувствие судьбы сына.  
+     🔹 <strong>Микеланджело</strong> — создатель гигантской статуи «Давид», символа силы и духа.  
+     🔹 <strong>Рембрандт</strong> — голландский мастер света и тени, автор «Возвращения блудного сына», передающего глубокую эмоциональность.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K4.png" alt="Давид" title="Статуя Давида — символ эпохи">
+    <div class="caption">Микеланджело изваял Давида из цельного куска мрамора в 26 лет</div>
+  </div>
+</section>
+
+<section>
+  <h2>Развитие науки</h2>
+  <p>Возрождение стало и эпохой научной революции:</p>
+  <ul>
+    <li><strong>Николай Коперник</strong> — обосновал, что Земля вращается вокруг Солнца</li>
+    <li><strong>Джордано Бруно</strong> — говорил о бесконечности Вселенной, был сожжён инквизицией</li>
+    <li><strong>Галилео Галилей</strong> — изобрёл телескоп, подтвердил идеи Коперника</li>
+    <li><strong>Исаак Ньютон</strong> — сформулировал закон всемирного тяготения</li>
+    <li><strong>Джон Локк</strong> — провозгласил идею прав человека: на жизнь, свободу, собственность</li>
+  </ul>
+
+  <div class="image-container fade-in">
+    <img src="./img/K5.png" alt="Галилей с телескопом" title="Галилей и наблюдение космоса">
+    <div class="caption">Наука становится самостоятельной и выходит за пределы религии</div>
+  </div>
+</section>
+
+<section>
+  <h2>Итоги эпохи Возрождения</h2>
+  <p>📚 Сформировалась культура, основанная на разуме, искусстве и свободе.  
+     🎭 Искусство достигло невиданной ранее глубины.  
+     🔭 Наука совершила революцию в представлении о мире.  
+     🧠 Человек стал восприниматься как уникальная и разумная личность.  
+     ✍ Это положило основы европейской цивилизации Нового времени.</p>
+</section>
+    </div>
+
+    <footer>
+        &copy; 2025-2026 Блочный проект GPT/Leader Гуманизм: Культура и наука Нового Времени в Западной Европе
+    </footer>
+</body>
+</html>
+
